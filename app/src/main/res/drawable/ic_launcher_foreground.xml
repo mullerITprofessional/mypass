@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Squircle Badge Background Glow -->
+    <path
+        android:fillColor="#0D1F3D"
+        android:pathData="M32,24 C44,24 64,24 76,24 C82,24 86,28 86,34 C86,46 86,62 86,74 C86,80 82,84 76,84 C64,84 44,84 32,84 C26,84 22,80 22,74 C22,62 22,46 22,34 C22,28 26,24 32,24 Z" />
+
+    <!-- Lock Shackle Arch -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M44,48 L44,39 C44,33.5 48.5,29 54,29 C59.5,29 64,33.5 64,39 L64,48" />
+
+    <!-- Lock Body -->
+    <path
+        android:fillColor="#0072FF"
+        android:pathData="M39,48 L69,48 C72,48 74,50 74,53 L74,71 C74,74 72,76 69,76 L39,76 C36,76 34,74 34,71 L34,53 C34,50 36,48 39,48 Z" />
+
+    <!-- Keyhole -->
+    <path
+        android:fillColor="#060B14"
+        android:pathData="M54,55 A3.5,3.5 0 0,0 50.5,58.5 C50.5,60 51.5,61.2 52.8,61.7 L52.2,67 L55.8,67 L55.2,61.7 C56.5,61.2 57.5,60 57.5,58.5 A3.5,3.5 0 0,0 54,55 Z" />
+
+    <!-- Orbital Ring / Shield Sweep Accent -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M27,65 C31,76 43,84 57,83 C71,82 82,72 84,58 C85,50 82,42 77,36" />
+</vector>
